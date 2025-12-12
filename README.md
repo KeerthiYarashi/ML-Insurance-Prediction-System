@@ -5,9 +5,6 @@ No errors, no extra text — perfect for your insurance ML project.
 
 ---
 
-# ✅ **COPY–PASTE README.md FOR GITHUB**
-
-```markdown
 # 🧠 Insurance Premium Prediction System
 
 This project is an end-to-end machine learning system that predicts **insurance premium categories** using user details such as age, weight, height, income, smoking habits, city, and occupation. It includes **ML model training**, a **FastAPI backend**, and a **Streamlit frontend** for real-time predictions.
@@ -162,4 +159,5 @@ Built with ❤️ using Machine Learning, FastAPI, and Streamlit.
 ```
 
 ---
+
 
