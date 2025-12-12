@@ -1,0 +1,69 @@
+{
+    "PAT-002": {
+        "name": "Keerthi",
+        "age": 62,
+        "gender": "female",
+        "height": 155.0,
+        "weight": 85.0,
+        "bmi": 35.38,
+        "verdict": "Obesity"
+    },
+    "PAT-003": {
+        "name": "Robert Williams",
+        "age": 38,
+        "gender": "male",
+        "height": "185 cm",
+        "weight": "90 kg",
+        "bmi": 26.3,
+        "blood_type": "B-",
+        "admission_date": "2024-01-20",
+        "diagnosis": "Fracture - Left Arm",
+        "room_number": "312",
+        "doctor": "Dr. Lisa Anderson",
+        "status": "Recovering",
+        "medications": [
+            "Morphine",
+            "Antibiotics"
+        ],
+        "contact": "555-0103"
+    },
+    "PAT-004": {
+        "name": "Maria Garcia",
+        "age": 29,
+        "gender": "female",
+        "height": "160 cm",
+        "weight": "55 kg",
+        "bmi": 21.5,
+        "blood_type": "AB+",
+        "admission_date": "2024-01-22",
+        "diagnosis": "Appendicitis - Post Surgery",
+        "room_number": "208",
+        "doctor": "Dr. James Wilson",
+        "status": "Recovering",
+        "medications": [
+            "Pain Relief",
+            "Antibiotics"
+        ],
+        "contact": "555-0104"
+    },
+    "PAT-005": {
+        "name": "David Brown",
+        "age": 71,
+        "gender": "male",
+        "height": "172 cm",
+        "weight": "75 kg",
+        "bmi": 25.4,
+        "blood_type": "O-",
+        "admission_date": "2024-01-19",
+        "diagnosis": "Heart Disease",
+        "room_number": "ICU-01",
+        "doctor": "Dr. Sarah Johnson",
+        "status": "Critical",
+        "medications": [
+            "Beta Blockers",
+            "Aspirin",
+            "Statins"
+        ],
+        "contact": "555-0105"
+    }
+}
